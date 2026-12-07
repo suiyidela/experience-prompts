@@ -9,7 +9,7 @@
 
 | 专题 | 领域标签 | 内容简介 | 文件 |
 | :--- | :--- | :--- | :--- |
-| **Windows 与双场景游戏显示优化** | `Windows` `硬件` `显卡` `显示配置` | 一次完整的 Windows 11 + 混合大小核 + 中端 A 卡 + 双显示器（240Hz 竞技 / 4K 单机）调校排障实录与 Agent 提示词 | [实际情况与解法](topics/windows-gaming-display-optimizer/README.md) · [可分享提示词](topics/windows-gaming-display-optimizer/prompt.md) |
+| **Windows、双场景显示与高刷鼠标全链路优化** | `Windows` `硬件` `显卡` `显示配置` `高刷鼠标` `FPS 灵敏度` | 一次完整的 Windows 11 + 混合大小核 + 中端 A 卡 + 双显示器（240Hz 竞技 / 4K 单机）+ 无线高刷鼠标与 CS2 灵敏度调校排障实录与 Agent 提示词 | [实际情况与解法](topics/windows-gaming-display-optimizer/README.md) · [可分享提示词](topics/windows-gaming-display-optimizer/prompt.md) |
 
 ---
 
